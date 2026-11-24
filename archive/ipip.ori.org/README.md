@@ -8,20 +8,29 @@ come from the IPIP. Lewis R. Goldberg, who started the IPIP and wrote the site, 
 2026. We keep this copy so that the pool, its scale keys and its guidance stay available if the
 site goes offline.
 
-Start at [the home page of the copy](index.htm).
+Start at [the home page of the copy](home.md).
 
 ## What is in the copy
 
-- Each page and file that a link on the site reaches, and `newTranslations.htm`, which no link
-  reaches. The files have no change: each file is byte for byte as the server sent it.
-- [MANIFEST.csv](MANIFEST.csv) lists each file with its address, size, SHA-256 checksum and the
-  date it was taken. At the end it lists the links that failed (34 on 24 November 2026). They
-  were already broken on the live site: most are helper files of pages exported from Word.
-- Links to other websites go to those websites. They are not copied.
+- Each page that a link on the site reaches, and `newTranslations.htm`, which no link reaches,
+  made into a Markdown file. The text, the tables and the links are kept. The layout, colours
+  and fonts of the site are not.
+- The documents on the site (PDF, Word, Excel, CSV and one image), with no change.
+- [MANIFEST.csv](MANIFEST.csv) lists each address with the file it became, and the size and
+  SHA-256 checksum of the file as the server sent it. At the end it lists the links that failed
+  (34 on 24 November 2026). They were already broken on the live site: most are helper files
+  of pages exported from Word.
 
-One link on the site differs from its file name only in upper and lower case
-(`newSingleconstructs.htm` for `newSingleConstructs.htm`). The original server ignores case, but
-this copy does not, so that one link does not open here.
+How the pages were changed:
+
+- `index.htm` is now `home.md`, and each other page `name.htm` is now `name.md`.
+- Spaces in file names are now hyphens.
+- Links between pages go to the Markdown files. A link to a page that the site does not have
+  goes to its original address. Links to places in a page (`#name`) go to the top of the page.
+- Each page starts with a line that gives its original address.
+- Tables that the site used only for layout are now plain text. Each cell of a data table is on
+  one line.
+- The helper files that Word saves with an HTML page (`*_files` folders) are not kept.
 
 ## Licence and ownership
 
@@ -43,12 +52,12 @@ Institute and the authors.
 
 ## How to cite the IPIP
 
-Use the guidance in the copy of [the citation page](newCitation.htm), and cite the original
+Use the guidance in the copy of [the citation page](newCitation.md), and cite the original
 address, https://ipip.ori.org/. Do not cite this copy as the source.
 
 ## Other copies
 
-The Internet Archive also keeps copies of the site:
+The Internet Archive keeps copies of the original pages, with their layout:
 https://web.archive.org/web/*/ipip.ori.org/*
 
 On 24 November 2026 we asked the Internet Archive to save these main pages again:
@@ -74,12 +83,14 @@ On 24 November 2026 we asked the Internet Archive to save these main pages again
 
 ## How to make the copy again
 
-From the root of the repository:
+The script needs [pandoc](https://pandoc.org/) (`brew install pandoc`). From the root of the
+repository:
 
 ```
 python3 tools/mirror_ipip.py archive/ipip.ori.org
 ```
 
-The script uses only the Python standard library. It sends one request each second. It does not
-delete files that are no longer on the site, so to make a clean copy, delete the folder (but keep
-this README) and run the script again.
+The script downloads the site (one request each second, about 10 minutes) into a temporary folder,
+deletes the files in this folder except this README, and writes the new copy. To keep the
+download, give a folder as a second argument. If that folder already holds a download, the
+script uses it and does not contact the site.

@@ -7,10 +7,10 @@ All content in this repository, documents and code, is released under the MIT
 License. See the LICENSE file. In this repository, "the Software" in that
 licence includes the documents.
 
-Exception: archive/ipip.ori.org/ is an unchanged copy of the International
-Personality Item Pool website (https://ipip.ori.org/), kept so that it stays
-available. It is not under the MIT License and Quarterdeck does not own it.
-Its items and scales are in the public domain. The other pages stay with the
+Exception: archive/ipip.ori.org/ is a copy of the International Personality
+Item Pool website (https://ipip.ori.org/), with the pages made into Markdown,
+kept so that it stays available. It is not under the MIT License and
+Quarterdeck does not own it. Its items and scales are in the public domain. The other pages stay with the
 Oregon Research Institute and their authors. Only README.md and MANIFEST.csv
 in that folder were written for Open Leadership.
 
