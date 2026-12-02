@@ -1,8 +1,4 @@
----
-title: "Mandarin-translation-of-IPIP-NEO-120"
----
-
-> Archive copy of <https://ipip.ori.org/Mandarin%20translation%20of%20IPIP-NEO-120.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Mandarin-translation-of-IPIP-NEO-120" (<https://ipip.ori.org/Mandarin%20translation%20of%20IPIP-NEO-120.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Mandarin Chinese Translation and Validation of [Johnson's (2014) IPIP-NEO-120](30FacetNEO-PI-RItems.md).
 

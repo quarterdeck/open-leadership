@@ -1,8 +1,4 @@
----
-title: "ChineseIPIP-120norms"
----
-
-> Archive copy of <https://ipip.ori.org/ChineseIPIP-120norms.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "ChineseIPIP-120norms" (<https://ipip.ori.org/ChineseIPIP-120norms.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 Chinese means and standard deviations of Big-5 traits and their facets
 

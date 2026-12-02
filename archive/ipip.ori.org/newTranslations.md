@@ -1,8 +1,4 @@
----
-title: "Translating IPIP Items"
----
-
-> Archive copy of <https://ipip.ori.org/newTranslations.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Translating IPIP Items" (<https://ipip.ori.org/newTranslations.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 ****Translating IPIP Items into Other Languages****
 

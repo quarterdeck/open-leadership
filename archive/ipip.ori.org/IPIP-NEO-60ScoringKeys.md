@@ -1,8 +1,4 @@
----
-title: "IPIP-NEO-60ScoringKeys."
----
-
-> Archive copy of <https://ipip.ori.org/IPIP-NEO-60ScoringKeys.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "IPIP-NEO-60ScoringKeys." (<https://ipip.ori.org/IPIP-NEO-60ScoringKeys.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 |  |  |
 |----|----|

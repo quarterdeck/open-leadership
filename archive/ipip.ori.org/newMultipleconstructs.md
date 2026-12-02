@@ -1,8 +1,4 @@
----
-title: "Multi-Construct IPIP Inventories"
----
-
-> Archive copy of <https://ipip.ori.org/newMultipleconstructs.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Multi-Construct IPIP Inventories" (<https://ipip.ori.org/newMultipleconstructs.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Multi-Construct IPIP Inventories
 

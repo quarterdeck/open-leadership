@@ -1,8 +1,4 @@
----
-title: "Rasch VIA Key"
----
-
-> Archive copy of <https://ipip.ori.org/RaschVIAKey.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Rasch VIA Key" (<https://ipip.ori.org/RaschVIAKey.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # List of Examined Items (du Plessis & de Bruin, 2015)
 

@@ -1,8 +1,4 @@
----
-title: "IPIP300-120ComparisonTable_Maples_etal"
----
-
-> Archive copy of <https://ipip.ori.org/IPIP300-120ComparisonTable_Maples_etal.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "IPIP300-120ComparisonTable_Maples_etal" (<https://ipip.ori.org/IPIP300-120ComparisonTable_Maples_etal.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 |     |
 |-----|

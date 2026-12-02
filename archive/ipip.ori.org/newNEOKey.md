@@ -1,8 +1,4 @@
----
-title: "NEO Key_facets/domains"
----
-
-> Archive copy of <https://ipip.ori.org/newNEOKey.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "NEO Key_facets/domains" (<https://ipip.ori.org/newNEOKey.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 **The Items in Each of the Preliminary IPIP Scales\
 Measuring Constructs Similar to Those in the NEO-PI-R**

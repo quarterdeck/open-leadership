@@ -1,8 +1,4 @@
----
-title: "HEXACO-PI_key"
----
-
-> Archive copy of <https://ipip.ori.org/newHEXACO_PI_key.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "HEXACO-PI_key" (<https://ipip.ori.org/newHEXACO_PI_key.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 |  |  |
 |----|----|

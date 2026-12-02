@@ -1,8 +1,4 @@
----
-title: "AB5C Table"
----
-
-> Archive copy of <https://ipip.ori.org/newAB5CTable.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "AB5C Table" (<https://ipip.ori.org/newAB5CTable.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Characteristics of the 45 Preliminary IPIP Scales Targeted at the AB5C Facets
 

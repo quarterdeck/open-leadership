@@ -1,8 +1,4 @@
----
-title: "IPIP-NEO-60 Domains Comparison Table"
----
-
-> Archive copy of <https://ipip.ori.org/IPIP-NEO-60ComparisonTable.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "IPIP-NEO-60 Domains Comparison Table" (<https://ipip.ori.org/IPIP-NEO-60ComparisonTable.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # A Comparison between the 5 Broad Domains in Costa and McCrae's NEO Personality Inventory (NEO-PI-R) and the Corresponding IPIP-NEO-60 Scales
 

@@ -1,8 +1,4 @@
----
-title: "VIA_Table"
----
-
-> Archive copy of <https://ipip.ori.org/IPIP-VIA-R_Table.html>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "VIA_Table" (<https://ipip.ori.org/IPIP-VIA-R_Table.html>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 **Characteristics of Each of the 24 Balanced and Culture-Fair\
 IPIP-VIA-R Short Scales (Before and After Scale Refinements)\

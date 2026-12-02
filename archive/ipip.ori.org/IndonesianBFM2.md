@@ -1,8 +1,4 @@
----
-title: "Bahasa Indonesian Translation of the IPIP Big-Five Factor Markers 2"
----
-
-> Archive copy of <https://ipip.ori.org/IndonesianBFM2.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Bahasa Indonesian Translation of the IPIP Big-Five Factor Markers 2" (<https://ipip.ori.org/IndonesianBFM2.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Indonesian Translation of the [50-Item Lexical Big-Five Factor Markers](newBigFive5broadKey.md)
 

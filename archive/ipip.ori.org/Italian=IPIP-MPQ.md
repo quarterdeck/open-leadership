@@ -1,8 +1,4 @@
----
-title: "Italian Translation of the IPIP-MPQ Scales"
----
-
-> Archive copy of <https://ipip.ori.org/Italian=IPIP-MPQ.html>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Italian Translation of the IPIP-MPQ Scales" (<https://ipip.ori.org/Italian=IPIP-MPQ.html>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Italian Translation of the [IPIP-MPQ Scales](newMPQKey.md)
 

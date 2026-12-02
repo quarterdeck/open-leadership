@@ -1,8 +1,4 @@
----
-title: "IPIP Scale Scoring Instructions"
----
-
-> Archive copy of <https://ipip.ori.org/newScoringInstructions.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "IPIP Scale Scoring Instructions" (<https://ipip.ori.org/newScoringInstructions.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Converting IPIP Item Responses to Scale Scores
 

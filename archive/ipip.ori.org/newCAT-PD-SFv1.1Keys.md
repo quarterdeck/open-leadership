@@ -1,8 +1,4 @@
----
-title: "CAT-Personality Disorder Scales Keys"
----
-
-> Archive copy of <https://ipip.ori.org/newCAT-PD-SFv1.1Keys.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "CAT-Personality Disorder Scales Keys" (<https://ipip.ori.org/newCAT-PD-SFv1.1Keys.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 CAT-Personality Disorder Scales Static Form\
 (CAT-PD-SF, v1.1)

@@ -1,8 +1,4 @@
----
-title: "Chinese Translation of the IPIP 50-item Big-Five markers"
----
-
-> Archive copy of <https://ipip.ori.org/ChineseAB5CFactorMarkers.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Chinese Translation of the IPIP 50-item Big-Five markers" (<https://ipip.ori.org/ChineseAB5CFactorMarkers.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Chinese Translation of the [IPIP 50-item Big-Five markers](newBigFive5broadKey.md)
 

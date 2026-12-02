@@ -1,8 +1,4 @@
----
-title: "CPI Comparison Table"
----
-
-> Archive copy of <https://ipip.ori.org/newCPITable.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "CPI Comparison Table" (<https://ipip.ori.org/newCPITable.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 33 Scales in Gough's California Psychological Inventory (CPI) and the\
 Corresponding 33 Preliminary IPIP Scales Measuring Similar Constructs

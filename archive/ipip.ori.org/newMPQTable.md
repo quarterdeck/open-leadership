@@ -1,8 +1,4 @@
----
-title: "MPQ Comparison Table"
----
-
-> Archive copy of <https://ipip.ori.org/newMPQTable.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "MPQ Comparison Table" (<https://ipip.ori.org/newMPQTable.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # A Comparison Between 12 Scales in Tellegen's Multidimensional Personality Questionnaire (MPQ) and the Corresponding 12 Preliminary IPIP Scales Measuring Similar Constructs
 

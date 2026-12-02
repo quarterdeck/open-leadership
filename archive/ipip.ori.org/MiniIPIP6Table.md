@@ -1,8 +1,4 @@
----
-title: "Mini-IPIP6 Shortened Measures of the Big-Six Domains"
----
-
-> Archive copy of <https://ipip.ori.org/MiniIPIP6Table.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Mini-IPIP6 Shortened Measures of the Big-Six Domains" (<https://ipip.ori.org/MiniIPIP6Table.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Characteristics of the Mini-IPIP6 Shortened Measures of the Big-Six Domains
 

@@ -1,8 +1,4 @@
----
-title: "Otjiherero Translation of Six IPIP NEO PI Agreeableness Facets"
----
-
-> Archive copy of <https://ipip.ori.org/OtjihereroAgreeableness.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Otjiherero Translation of Six IPIP NEO PI Agreeableness Facets" (<https://ipip.ori.org/OtjihereroAgreeableness.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Otjiherero Translation of [Six IPIP NEO PI Agreeableness Facets](newNEOFacetsKey.md)
 

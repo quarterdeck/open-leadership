@@ -1,8 +1,4 @@
----
-title: "Hungarian Translation of the IPIP NEO Domains"
----
-
-> Archive copy of <https://ipip.ori.org/HungarianIPIP-NEODomains.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Hungarian Translation of the IPIP NEO Domains" (<https://ipip.ori.org/HungarianIPIP-NEODomains.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Hungarian Translation of  the [IPIP NEO Domains](newNEODomainsKey.md)
 

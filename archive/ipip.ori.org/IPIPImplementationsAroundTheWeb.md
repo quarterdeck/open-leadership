@@ -1,8 +1,4 @@
----
-title: "Versions of IPIP Measures around the World Wide Web"
----
-
-> Archive copy of <https://ipip.ori.org/IPIPImplementationsAroundTheWeb.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Versions of IPIP Measures around the World Wide Web" (<https://ipip.ori.org/IPIPImplementationsAroundTheWeb.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Versions of IPIP Measures around the World Wide Web
 

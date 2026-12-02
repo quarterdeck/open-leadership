@@ -1,8 +1,4 @@
----
-title: "Polish Translation and Validation of the Donnellan et al. (2006) mini-IPIP"
----
-
-> Archive copy of <https://ipip.ori.org/PolishMini-IPIP.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Polish Translation and Validation of the Donnellan et al. (2006) mini-IPIP" (<https://ipip.ori.org/PolishMini-IPIP.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Polish Translation and Validation of the [Donnellan et al. (2006) mini-IPIP](MiniIPIPTable.md).
 

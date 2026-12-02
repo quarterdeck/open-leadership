@@ -1,8 +1,4 @@
----
-title: "Finding Scales to Measure Particular Personality Constructs"
----
-
-> Archive copy of <https://ipip.ori.org/Finding_Scales_to_Measure_Particular_Constructs.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Finding Scales to Measure Particular Personality Constructs" (<https://ipip.ori.org/Finding_Scales_to_Measure_Particular_Constructs.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Finding Scales to Measure Particular Personality Constructs
 

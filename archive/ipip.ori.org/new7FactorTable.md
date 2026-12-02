@@ -1,8 +1,4 @@
----
-title: "7 Factor Table"
----
-
-> Archive copy of <https://ipip.ori.org/new7FactorTable.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "7 Factor Table" (<https://ipip.ori.org/new7FactorTable.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Characteristics of the Preliminary IPIP Scales Measuring the 7 Factors from Saucier (1997)
 

@@ -1,8 +1,4 @@
----
-title: "Acknowledgements"
----
-
-> Archive copy of <https://ipip.ori.org/newAcknowledgements.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Acknowledgements" (<https://ipip.ori.org/newAcknowledgements.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Acknowledgements
 

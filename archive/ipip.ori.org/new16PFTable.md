@@ -1,8 +1,4 @@
----
-title: "16PF Comparison Table"
----
-
-> Archive copy of <https://ipip.ori.org/new16PFTable.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "16PF Comparison Table" (<https://ipip.ori.org/new16PFTable.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # A Comparison Between the Scales in Cattell's 16 Personality Factor Questionnaire (16PF) and the Corresponding 16 Preliminary IPIP Scales Measuring Similar Constructs
 

@@ -1,8 +1,4 @@
----
-title: "VIA_Key"
----
-
-> Archive copy of <https://ipip.ori.org/IPIP-VIA-R-core-strengths_Key.html>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "VIA_Key" (<https://ipip.ori.org/IPIP-VIA-R-core-strengths_Key.html>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 |  |  |
 |----|----|

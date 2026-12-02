@@ -1,8 +1,4 @@
----
-title: "Norms and Data Sets"
----
-
-> Archive copy of <https://ipip.ori.org/newNorms.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Norms and Data Sets" (<https://ipip.ori.org/newNorms.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Information about Norms and Data Sets
 

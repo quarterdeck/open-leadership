@@ -1,8 +1,4 @@
----
-title: "UrduConscientiousness"
----
-
-> Archive copy of <https://ipip.ori.org/UrduConscientiousness.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "UrduConscientiousness" (<https://ipip.ori.org/UrduConscientiousness.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Urdu Translation of [NEO Conscientiousness Domain Scale](newNEODomainsKey.md)
 

@@ -1,8 +1,4 @@
----
-title: "NEO Domains Table"
----
-
-> Archive copy of <https://ipip.ori.org/newNEO_DomainsTable.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "NEO Domains Table" (<https://ipip.ori.org/newNEO_DomainsTable.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # A Comparison between the 5 Broad Domains in Costa and McCrae's NEO Personality Inventory (NEO-PI-R) and the Corresponding Preliminary IPIP Scales Measuring Similar Constructs
 

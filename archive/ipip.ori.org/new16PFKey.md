@@ -1,8 +1,4 @@
----
-title: "16PF preliminary items"
----
-
-> Archive copy of <https://ipip.ori.org/new16PFKey.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "16PF preliminary items" (<https://ipip.ori.org/new16PFKey.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 **The Items in the 16 Preliminary IPIP Scales\
 Measuring Constructs Similar to Those in\

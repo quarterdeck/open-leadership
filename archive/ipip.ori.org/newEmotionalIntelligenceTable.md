@@ -1,8 +1,4 @@
----
-title: "Emotional Intelligence Table"
----
-
-> Archive copy of <https://ipip.ori.org/newEmotionalIntelligenceTable.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Emotional Intelligence Table" (<https://ipip.ori.org/newEmotionalIntelligenceTable.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 Coefficient Alpha Reliability Estimates for the IPIP Scales\
 Measuring Seven Components Potentially Related to\

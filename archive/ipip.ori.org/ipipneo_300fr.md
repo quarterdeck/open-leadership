@@ -1,8 +1,4 @@
----
-title: "ipipneo_300fr"
----
-
-> Archive copy of <https://ipip.ori.org/ipipneo_300fr.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "ipipneo_300fr" (<https://ipip.ori.org/ipipneo_300fr.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 |  |  |
 |----|----|

@@ -1,8 +1,4 @@
----
-title: "IPIP Home"
----
-
-> Archive copy of <https://ipip.ori.org/index.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "IPIP Home" (<https://ipip.ori.org/index.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 International Personality Item Pool
 

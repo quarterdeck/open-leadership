@@ -1,8 +1,4 @@
----
-title: "Mini-IPIP6 Scoring Key"
----
-
-> Archive copy of <https://ipip.ori.org/MiniIPIP6Key.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Mini-IPIP6 Scoring Key" (<https://ipip.ori.org/MiniIPIP6Key.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Items in the Mini-IPIP6
 

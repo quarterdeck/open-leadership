@@ -1,8 +1,4 @@
----
-title: "Dutch Translation of the Mini-IPIP"
----
-
-> Archive copy of <https://ipip.ori.org/DutchMini-IPIP.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Dutch Translation of the Mini-IPIP" (<https://ipip.ori.org/DutchMini-IPIP.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Dutch Translation of the [Mini-IPIP](MiniIPIPKey.md)
 

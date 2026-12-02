@@ -1,8 +1,4 @@
----
-title: "HPI Comparison Table"
----
-
-> Archive copy of <https://ipip.ori.org/newHPITable.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "HPI Comparison Table" (<https://ipip.ori.org/newHPITable.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Hogan Personality Inventory (HPI) and the Corresponding Preliminary IPIP Scales Measuring Similar Constructs
 

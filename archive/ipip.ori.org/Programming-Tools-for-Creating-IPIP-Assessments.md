@@ -1,8 +1,4 @@
----
-title: "Programming Tools for Creating IPIP Assessments"
----
-
-> Archive copy of <https://ipip.ori.org/Programming%20Tools%20for%20Creating%20IPIP%20Assessments.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Programming Tools for Creating IPIP Assessments" (<https://ipip.ori.org/Programming%20Tools%20for%20Creating%20IPIP%20Assessments.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Programming Tools for Creating IPIP Assessments
 

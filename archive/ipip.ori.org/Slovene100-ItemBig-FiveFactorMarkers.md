@@ -1,8 +1,4 @@
----
-title: "Slovene Translation of the 100-Item Lexical Big-Five Factor Markers"
----
-
-> Archive copy of <https://ipip.ori.org/Slovene100-ItemBig-FiveFactorMarkers.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Slovene Translation of the 100-Item Lexical Big-Five Factor Markers" (<https://ipip.ori.org/Slovene100-ItemBig-FiveFactorMarkers.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Slovene Translation of the [100-Item Lexical Big-Five Factor Markers](newBigFive5broadKey.md)
 

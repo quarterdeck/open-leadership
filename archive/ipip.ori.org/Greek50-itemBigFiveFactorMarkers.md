@@ -1,8 +1,4 @@
----
-title: "Greek Translation of the 50-Item Lexical Big-Five Factor Markers"
----
-
-> Archive copy of <https://ipip.ori.org/Greek50-itemBigFiveFactorMarkers.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Greek Translation of the 50-Item Lexical Big-Five Factor Markers" (<https://ipip.ori.org/Greek50-itemBigFiveFactorMarkers.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Greek Translation of the [50-Item Lexical Big-Five Factor Markers](newBigFive5broadKey.md)
 

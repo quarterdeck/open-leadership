@@ -1,8 +1,4 @@
----
-title: "Nepali Translation of the Mini-IPIP"
----
-
-> Archive copy of <https://ipip.ori.org/NepaliMini-IPIP.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Nepali Translation of the Mini-IPIP" (<https://ipip.ori.org/NepaliMini-IPIP.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 **Nepali Translation of the **[**Mini-IPIP**](MiniIPIPKey.md) Provided by
 

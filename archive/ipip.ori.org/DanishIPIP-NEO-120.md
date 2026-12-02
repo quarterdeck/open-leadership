@@ -1,8 +1,4 @@
----
-title: "Danish Translation of the 30 IPIP-NEO-120 Facet Scales"
----
-
-> Archive copy of <https://ipip.ori.org/DanishIPIP-NEO-120.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Danish Translation of the 30 IPIP-NEO-120 Facet Scales" (<https://ipip.ori.org/DanishIPIP-NEO-120.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Danish Translation of the [30 IPIP-NEO-120 Facet Scales](30FacetNEO-PI-RItems.md)
 

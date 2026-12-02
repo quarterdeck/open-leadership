@@ -1,8 +1,4 @@
----
-title: "Can information on the IPIP website be used to cheat on job selection tests?"
----
-
-> Archive copy of <https://ipip.ori.org/newCheatWarning.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Can information on the IPIP website be used to cheat on job selection tests?" (<https://ipip.ori.org/newCheatWarning.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Can information on the IPIP website be used to cheat on job selection tests?
 

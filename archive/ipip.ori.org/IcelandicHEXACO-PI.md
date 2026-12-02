@@ -1,8 +1,4 @@
----
-title: "Icelandic Translation of the HEXACO Personality Inventory"
----
-
-> Archive copy of <https://ipip.ori.org/IcelandicHEXACO-PI.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Icelandic Translation of the HEXACO Personality Inventory" (<https://ipip.ori.org/IcelandicHEXACO-PI.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Icelandic Translation of the [HEXACO Personality Inventory](newHEXACO_PI_key.md)
 

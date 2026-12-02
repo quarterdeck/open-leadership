@@ -1,8 +1,4 @@
----
-title: "7 Factor items"
----
-
-> Archive copy of <https://ipip.ori.org/new7FactorKey.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "7 Factor items" (<https://ipip.ori.org/new7FactorKey.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # The Items in the 7 Preliminary IPIP Scales Measuring the 7 Factors from Saucier (1997)
 

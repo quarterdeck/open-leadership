@@ -1,8 +1,4 @@
----
-title: "Romanian Translation of 2504 IPIP Items, Organized by Scales"
----
-
-> Archive copy of <https://ipip.ori.org/Romanian2504Items.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Romanian Translation of 2504 IPIP Items, Organized by Scales" (<https://ipip.ori.org/Romanian2504Items.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Romanian Translation of 2504 IPIP Items, Organized by Scales
 

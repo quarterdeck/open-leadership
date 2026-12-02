@@ -1,8 +1,4 @@
----
-title: "Japanese Translation of the IPIP-IPC Survey"
----
-
-> Archive copy of <https://ipip.ori.org/JapaneseIPIPIPC.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Japanese Translation of the IPIP-IPC Survey" (<https://ipip.ori.org/JapaneseIPIPIPC.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Japanese Translation of the [IPIP-IPC Survey](newIPIP-IPCSurvey.md)
 

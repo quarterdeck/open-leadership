@@ -1,8 +1,4 @@
----
-title: "30FacetNEO-PI-RItems_Maples_etal."
----
-
-> Archive copy of <https://ipip.ori.org/30FacetNEO-PI-RItems_Maples_etal.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "30FacetNEO-PI-RItems_Maples_etal." (<https://ipip.ori.org/30FacetNEO-PI-RItems_Maples_etal.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 |  |  |
 |----|----|

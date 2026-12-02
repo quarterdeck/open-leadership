@@ -1,8 +1,4 @@
----
-title: "Italian Translation of the 30 IPIP-NEO-120 Facet Scales"
----
-
-> Archive copy of <https://ipip.ori.org/ItalianIPIP-NEO-120.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Italian Translation of the 30 IPIP-NEO-120 Facet Scales" (<https://ipip.ori.org/ItalianIPIP-NEO-120.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Italian Translation of the [30 IPIP-NEO-120 Facet Scales](30FacetNEO-PI-RItems.md)
 

@@ -1,8 +1,4 @@
----
-title: "ChineseIPIP-120reliability"
----
-
-> Archive copy of <https://ipip.ori.org/ChineseIPIP-120reliability.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "ChineseIPIP-120reliability" (<https://ipip.ori.org/ChineseIPIP-120reliability.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 Reliability and validity of Mandarin translation of IPIP-NEO-120
 

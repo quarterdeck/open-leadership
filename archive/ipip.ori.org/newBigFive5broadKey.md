@@ -1,8 +1,4 @@
----
-title: "Big-Five Factor Markers"
----
-
-> Archive copy of <https://ipip.ori.org/newBigFive5broadKey.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Big-Five Factor Markers" (<https://ipip.ori.org/newBigFive5broadKey.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Big-Five Factor Markers
 

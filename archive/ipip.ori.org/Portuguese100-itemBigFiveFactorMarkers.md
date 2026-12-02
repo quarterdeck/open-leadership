@@ -1,8 +1,4 @@
----
-title: "Portuguese Translation of the Lexical Big-Five Factor Markers"
----
-
-> Archive copy of <https://ipip.ori.org/Portuguese100-itemBigFiveFactorMarkers.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Portuguese Translation of the Lexical Big-Five Factor Markers" (<https://ipip.ori.org/Portuguese100-itemBigFiveFactorMarkers.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Portuguese Translation of the [Lexical Big-Five Factor Markers](newBigFive5broadKey.md)
 

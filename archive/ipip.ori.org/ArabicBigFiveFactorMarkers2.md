@@ -1,8 +1,4 @@
----
-title: "Arabic Translation of the IPIP 50-item Big-Five markers"
----
-
-> Archive copy of <https://ipip.ori.org/ArabicBigFiveFactorMarkers2.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Arabic Translation of the IPIP 50-item Big-Five markers" (<https://ipip.ori.org/ArabicBigFiveFactorMarkers2.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Arabic Translation of the [IPIP 50-item Big-Five markers](newBigFive5broadKey.md)
 

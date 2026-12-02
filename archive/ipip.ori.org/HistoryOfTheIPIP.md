@@ -1,8 +1,4 @@
----
-title: "History of the IPIP"
----
-
-> Archive copy of <https://ipip.ori.org/HistoryOfTheIPIP.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "History of the IPIP" (<https://ipip.ori.org/HistoryOfTheIPIP.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # History of the International Personality Item Pool
 

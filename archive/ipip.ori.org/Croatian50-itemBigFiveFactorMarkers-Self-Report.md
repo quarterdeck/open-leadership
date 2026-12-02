@@ -1,8 +1,4 @@
----
-title: "Croatian Translation of the 50-Item Lexical Big-Five Factor Markers for Self-Report"
----
-
-> Archive copy of <https://ipip.ori.org/Croatian50-itemBigFiveFactorMarkers-Self-Report.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Croatian Translation of the 50-Item Lexical Big-Five Factor Markers for Self-Report" (<https://ipip.ori.org/Croatian50-itemBigFiveFactorMarkers-Self-Report.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Croatian Translation of the [50-Item Lexical Big-Five Factor Markers for Self-Report](newBigFive5broadKey.md)
 

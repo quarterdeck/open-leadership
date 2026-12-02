@@ -1,8 +1,4 @@
----
-title: "Index Of Scale Labels"
----
-
-> Archive copy of <https://ipip.ori.org/newIndexofScaleLabels.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Index Of Scale Labels" (<https://ipip.ori.org/newIndexofScaleLabels.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Alphabetical Index of 274 Labels for 463 IPIP Scales
 

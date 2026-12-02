@@ -1,8 +1,4 @@
----
-title: "IPIP300-120ComparisonTable"
----
-
-> Archive copy of <https://ipip.ori.org/IPIP300-120ComparisonTable.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "IPIP300-120ComparisonTable" (<https://ipip.ori.org/IPIP300-120ComparisonTable.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Characteristics of the 4-item IPIP Scales Measuring Constructs Similar to Those in the 30 NEO-PI-R Facet Scales (Johnson, 2014)
 

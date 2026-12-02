@@ -1,8 +1,4 @@
----
-title: "Croatian Translation of IPIP NEO PI Facets"
----
-
-> Archive copy of <https://ipip.ori.org/CroatianIPIP-NEOFacets.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Croatian Translation of IPIP NEO PI Facets" (<https://ipip.ori.org/CroatianIPIP-NEOFacets.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Croatian Translation of the [IPIP NEO PI Facets](newNEOFacetsKey.md)
 

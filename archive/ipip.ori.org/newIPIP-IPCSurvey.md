@@ -1,8 +1,4 @@
----
-title: "IPIP-IPC Survey"
----
-
-> Archive copy of <https://ipip.ori.org/newIPIP-IPCSurvey.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "IPIP-IPC Survey" (<https://ipip.ori.org/newIPIP-IPCSurvey.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 |  |  |  |  |  |  |  |
 |----|----|----|----|----|----|----|

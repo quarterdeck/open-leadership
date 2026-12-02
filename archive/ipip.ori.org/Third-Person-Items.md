@@ -1,8 +1,4 @@
----
-title: "Converting Items into Third-Person Format to Obtain Assessments of Others"
----
-
-> Archive copy of <https://ipip.ori.org/Third-Person-Items.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Converting Items into Third-Person Format to Obtain Assessments of Others" (<https://ipip.ori.org/Third-Person-Items.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Converting Items into Third-Person Format to Obtain Assessments of Others
 

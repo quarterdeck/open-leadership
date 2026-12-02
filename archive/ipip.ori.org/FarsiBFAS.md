@@ -1,8 +1,4 @@
----
-title: "Farsi Translation of the Big-Five Aspects Scales"
----
-
-> Archive copy of <https://ipip.ori.org/FarsiBFAS.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Farsi Translation of the Big-Five Aspects Scales" (<https://ipip.ori.org/FarsiBFAS.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Farsi Translation of the [Big-Five Aspects Scales](BFASKeys.md)
 

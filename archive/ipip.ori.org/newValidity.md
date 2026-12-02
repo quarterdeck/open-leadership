@@ -1,8 +1,4 @@
----
-title: "Validity"
----
-
-> Archive copy of <https://ipip.ori.org/newValidity.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Validity" (<https://ipip.ori.org/newValidity.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # "Validity" Indices for IPIP Measures
 

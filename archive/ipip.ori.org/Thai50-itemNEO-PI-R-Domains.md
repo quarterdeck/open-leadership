@@ -1,8 +1,4 @@
----
-title: "Thai Translation of IPIP NEO Domains"
----
-
-> Archive copy of <https://ipip.ori.org/Thai50-itemNEO-PI-R-Domains.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Thai Translation of IPIP NEO Domains" (<https://ipip.ori.org/Thai50-itemNEO-PI-R-Domains.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Thai Translation of the [IPIP NEO Domains](newNEODomainsKey.md)
 

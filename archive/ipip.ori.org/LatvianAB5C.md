@@ -1,8 +1,4 @@
----
-title: "Latvian Translation of IPIP 45 AB5C Facets"
----
-
-> Archive copy of <https://ipip.ori.org/LatvianAB5C.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Latvian Translation of IPIP 45 AB5C Facets" (<https://ipip.ori.org/LatvianAB5C.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Latvian Translation of the [IPIP 45 AB5C Facets](newAB5CKey.md)
 

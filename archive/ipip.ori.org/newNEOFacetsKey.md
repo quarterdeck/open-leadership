@@ -1,8 +1,4 @@
----
-title: "NEO Facets Key"
----
-
-> Archive copy of <https://ipip.ori.org/newNEOFacetsKey.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "NEO Facets Key" (<https://ipip.ori.org/newNEOFacetsKey.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 **The Items in Each of the Preliminary IPIP Scales\
 Measuring Constructs Similar to Those in the 30 NEO-PI-R Facet Scales**

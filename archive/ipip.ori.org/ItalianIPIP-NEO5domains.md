@@ -1,8 +1,4 @@
----
-title: "Italian Translation of the IPIP Representation of the 5 NEO-PI-R Broad Domains"
----
-
-> Archive copy of <https://ipip.ori.org/ItalianIPIP-NEO5domains.html>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Italian Translation of the IPIP Representation of the 5 NEO-PI-R Broad Domains" (<https://ipip.ori.org/ItalianIPIP-NEO5domains.html>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Italian Translation of the IPIP Representation of the [5 NEO-PI-R Broad Domains](newNEODomainsKey.md)
 

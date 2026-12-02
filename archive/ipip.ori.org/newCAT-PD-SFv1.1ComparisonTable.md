@@ -1,8 +1,4 @@
----
-title: "CAT-PD Static Form (CAT-PD-SF, v1.1)"
----
-
-> Archive copy of <https://ipip.ori.org/newCAT-PD-SFv1.1ComparisonTable.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "CAT-PD Static Form (CAT-PD-SF, v1.1)" (<https://ipip.ori.org/newCAT-PD-SFv1.1ComparisonTable.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 CAT-Personality Disorder Scales Static Form\
 (CAT-PD-SF, v1.1, Simms, et al., 2011)

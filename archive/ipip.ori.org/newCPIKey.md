@@ -1,8 +1,4 @@
----
-title: "CPI prelim"
----
-
-> Archive copy of <https://ipip.ori.org/newCPIKey.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "CPI prelim" (<https://ipip.ori.org/newCPIKey.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 **The Items in the 33 Preliminary IPIP Scales\
 Measuring Constructs Similar to Those in\

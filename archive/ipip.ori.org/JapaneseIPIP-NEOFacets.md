@@ -1,8 +1,4 @@
----
-title: "100-Item Inventory of the IPIP-NEO Domains"
----
-
-> Archive copy of <https://ipip.ori.org/JapaneseIPIP-NEOFacets.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "100-Item Inventory of the IPIP-NEO Domains" (<https://ipip.ori.org/JapaneseIPIP-NEOFacets.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Japanese Translation of the [IPIP-NEO Facets](newNEOFacetsKey.md)
 

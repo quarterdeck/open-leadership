@@ -1,8 +1,4 @@
----
-title: "BIS/BAS Key"
----
-
-> Archive copy of <https://ipip.ori.org/newBIS_BASkey.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "BIS/BAS Key" (<https://ipip.ori.org/newBIS_BASkey.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # The Items in Each of the Preliminary IPIP Scales Measuring the Constructs in Gray's Behavioral Inhibition and Activation Systems (BIS/BAS: Carver & White, 1994)
 

@@ -1,8 +1,4 @@
----
-title: "NEO Facets Table"
----
-
-> Archive copy of <https://ipip.ori.org/newNEO_FacetsTable.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "NEO Facets Table" (<https://ipip.ori.org/newNEO_FacetsTable.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # A Comparison between the 30 Facet Scales in Costa and McCrae's NEO Personality Inventory (NEO-PI-R) and the corresponding Preliminary IPIP Scales Measuring Similar Constructs
 

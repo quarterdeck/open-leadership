@@ -1,8 +1,4 @@
----
-title: "Swedish Translation of 1955 IPIP Items"
----
-
-> Archive copy of <https://ipip.ori.org/Swedish1955Items.htm>, taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
+> Archive copy of "Swedish Translation of 1955 IPIP Items" (<https://ipip.ori.org/Swedish1955Items.htm>), taken on 2026-11-24 and made into Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).
 
 # Swedish Translation of 1955 IPIP Items
 
