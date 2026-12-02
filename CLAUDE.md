@@ -47,7 +47,7 @@ selection. Use no clinical or diagnostic language.
 ## This repository is public
 
 `quarterdeck/open-leadership` is a public GitHub repository. Each push to `main` publishes the
-content on GitHub and on the site. Therefore:
+content on GitHub. Therefore:
 
 - `comparison/positioning.md` is published by Kris's decision (19 November 2026). Do not
   change a comparison with an incumbent in it, and do not add another comparison, before Kris
@@ -58,7 +58,7 @@ content on GitHub and on the site. Therefore:
 
 MIT for all content, documents and code (Kris's decision; it replaces the CC BY-SA default in
 section 6 of the specification). Each file carries a licence header. In Markdown, put this
-comment after the front matter or on the first line:
+comment on the first line:
 
 ```
 <!-- SPDX-License-Identifier: MIT. Copyright (c) Quarterdeck. -->
@@ -137,11 +137,11 @@ to `main`.
 - Learning outcomes use measurable verbs (analyse, apply, evaluate, plan).
 - Each unit includes a short, practical workplace scenario.
 
-## Site
+## Plain Markdown, no site
 
-GitHub Pages builds the site from the root of `main` with its built-in Jekyll (`_config.yml`).
-There is no build step and no workflow. The Markdown files are the pages, and `README.md` is the
-home page. The address is https://quarterdeck.github.io/open-leadership/.
+The repository is plain Markdown that people read on GitHub. There is no website, no Jekyll and
+no GitHub Pages. Do not add front matter. Link to other documents with relative links to the
+`.md` files.
 
 ## Profiles and tests
 

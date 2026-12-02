@@ -155,10 +155,10 @@ def convert(raw_dir, out_dir):
                 shutil.copyfile(source, target)
                 continue
             text = decode(source.read_bytes())
-            front_matter = f"---\ntitle: {json.dumps(page_title(text, name[:-3]))}\n---\n\n"
-            note = (f"> Archive copy of <{row['url'].replace(' ', '%20')}>, taken on {row['retrieved']} and made into "
+            note = (f"> Archive copy of \"{page_title(text, name[:-3])}\" (<{row['url'].replace(' ', '%20')}>), "
+                    f"taken on {row['retrieved']} and made into "
                     f"Markdown. It is not under the MIT licence of Open Leadership. See [the archive README](README.md).\n\n")
-            target.write_text(front_matter + note + to_markdown(text, names_file.name))
+            target.write_text(note + to_markdown(text, names_file.name))
     finally:
         os.unlink(names_file.name)
 
